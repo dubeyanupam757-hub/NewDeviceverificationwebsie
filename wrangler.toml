@@ -1,0 +1,8 @@
+name = "verify"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "verifydb"
+database_id = "PASTE_D1_ID_HERE"
